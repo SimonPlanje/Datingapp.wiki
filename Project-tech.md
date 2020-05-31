@@ -5,6 +5,8 @@
 ![ideas_benchmark](https://user-images.githubusercontent.com/63976685/83362021-57af2100-a38e-11ea-918a-9871bc69ca84.jpg)
 ### Benchmark
 ### Styleguide
+![styleguide](https://user-images.githubusercontent.com/63976685/83362593-d9a14900-a392-11ea-946c-dcd47baec075.png)
+
 
 ## Week 2
 ### Job story
