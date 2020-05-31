@@ -3,7 +3,7 @@
 ## Week 1
 ### Ideas
 ![ideas_benchmark](https://user-images.githubusercontent.com/63976685/83362021-57af2100-a38e-11ea-918a-9871bc69ca84.jpg)
-### Benchmark
+### First benchmark creation
 ![benchmark](https://user-images.githubusercontent.com/63976685/83362992-1753a100-a396-11ea-9827-b5931cf00091.png)
 ### Styleguide
 ![styleguide](https://user-images.githubusercontent.com/63976685/83362593-d9a14900-a392-11ea-946c-dcd47baec075.png)
