@@ -10,7 +10,7 @@
 
 ## Week 2
 * [Jobstory](Jobstory)
-* [Wireframe](Wireframe & wireflow)
+* [Wireframe & wireflow](Wireframe)
 * [Benchmark](Benchmark)
 
 ## Week 3
