@@ -6,7 +6,6 @@ There are two different kinds of Linters, the ones that are intergrated inside y
 ### VScode prettier
 I always have been using the plugin prettier for VScode because it has an option available that every time you save your document the plugin checks for anything that can be done more "pretty", and it immediately makes the changes. This makes it super easy to use and you literally do not have to do anything for it to work once it is activated from the extensions available in VScode. 
 
-! [prettier_instal](https://user-images.githubusercontent.com/63976685/83814384-ec7f8a80-a6be-11ea-8f95-5f9b55d94f0c.PNG)
-
+![prettier_instal](https://user-images.githubusercontent.com/63976685/83814384-ec7f8a80-a6be-11ea-8f95-5f9b55d94f0c.PNG)
 
 
