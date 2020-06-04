@@ -14,7 +14,7 @@
 When I am bored during the Corona period and am in the need of social contact with like minded people, I want to be able to quickly find these like minded people so I can start a conversation with them and talk about our shared interests.
 ### Wireframes & wireflow
 ![anitmated_gif_wireframe](https://user-images.githubusercontent.com/63976685/83650716-eef7bc80-a5b8-11ea-9c69-d42196122381.gif)
-![hifi_wirefrime_gif](https://user-images.githubusercontent.com/63976685/83661252-202ab980-a5c6-11ea-80f7-bbed65c6b906.gif)
+![hifi_wireframe_prototype_PT_2020_720p](https://user-images.githubusercontent.com/63976685/83737615-89a4d980-a653-11ea-9134-a1827f4485e2.gif)
 
 
 ## Week 3
