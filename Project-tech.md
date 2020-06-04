@@ -28,7 +28,7 @@ When I am bored during the Corona period and am in the need of social contact wi
 ### Template engine .ejs
 
 ### Code editor
-## Visual studio code
+![VSC](https://user-images.githubusercontent.com/63976685/83750029-f07ebe80-a664-11ea-8152-2304c86241ef.png)
 I have always been using brackets as a code editor, but i recently started using Visual Studio Code, since it works really well with a database. It has an build in terminal and it has a lot of downloadable plugins to make the workflow more pleasant. For example, I downloaded the plugin [prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode) to make the coding experience a lot more flawless. Prettier will fix most of the the little mistakes I make while coding. For example, when i forget to close my javascipt line normally the code editor would give an error but prettier will fix the little issue automatically when I save the document.
 ![prettier_instalation](https://user-images.githubusercontent.com/63976685/83748765-fb385400-a662-11ea-9ca5-6b27795a2585.PNG)
 
