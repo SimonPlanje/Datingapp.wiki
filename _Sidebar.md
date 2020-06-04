@@ -14,9 +14,9 @@
 * [Benchmark](Benchmark)
 
 ## Week 3
-* [npm packages](npm packages)
-* [Templating engine](Templating engine)
-* [Code editor](Code editor)
+* [npm packages](packages)
+* [Templating engine](Templating)
+* [Code editor](Editor)
 
 Week 4
 * [Linting](Linting)
