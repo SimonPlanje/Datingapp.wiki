@@ -11,7 +11,6 @@
 ## Week 2
 * [Jobstory](Jobstory)
 * [Wireframe & wireflow](Wireframe)
-* [Benchmark](Benchmark)
 
 ## Week 3
 * [npm packages](packages)
@@ -20,4 +19,5 @@
 
 ## Week 4
 * [Linting](Linting)
+* [Requirements list & MoSCoW](Requirements)
 
