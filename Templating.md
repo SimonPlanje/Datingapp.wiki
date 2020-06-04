@@ -2,7 +2,6 @@
 
 #### What is templating?
 "JavaScript templating refers to the client side data binding method implemented with the JavaScript language. This approach became popular thanks to JavaScript's increased use, its increase in client processing capabilities, and the trend to outsource computations to the client's web browser."
+_[Kind regards Wikipedia](https://en.wikipedia.org/wiki/JavaScript_templating#:~:text=JavaScript%20templating%20refers%20to%20the,to%20the%20client's%20web%20browser.)_
 
-_https://en.wikipedia.org/wiki/JavaScript_templating#:~:text=JavaScript%20templating%20refers%20to%20the,to%20the%20client's%20web%20browser._
-
-For the templating engine I decided to choose 
+For the templating engine I decided to choose between the two most common engines that had been discussed in class. [Handelbars](https://handlebarsjs.com/) and [EJS](https://ejs.co/). To start my researsch I wanderd around on both of the websites, soon I realised that the two engines have a lot common. They both have the same goal and, at the end, I think you can do the same with both of them. The EJS website was a lot more self explanatory and even helped me out to learn more about how templating engines exactly work. Especially considering the fact that I have never been working with these complicated add ons before. EJS had a very nice documentation, Handlebars on the other hand was little more chaotic and a bit more confusing layout for someone like me who is just getting started. So only that already was for me a good reason for me to pick EJS, more clear, nice documentation and easy to use. 
