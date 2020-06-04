@@ -12,6 +12,7 @@
 
 
 ## Week 2
+### Job story ske
 ### Job story
 When I am bored during the Corona period and am in the need of social contact with like minded people, I want to be able to quickly find these like minded people so I can start a conversation with them and talk about our shared interests.
 ### Wireframes & wireflow
