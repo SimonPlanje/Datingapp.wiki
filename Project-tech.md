@@ -12,8 +12,9 @@
 
 
 ## Week 2
-### Job story ske
 ### Job story
+![jobstory](https://user-images.githubusercontent.com/63976685/83747032-4ef56e00-a660-11ea-8280-c289244fa6b9.png)
+_https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27_
 When I am bored during the Corona period and am in the need of social contact with like minded people, I want to be able to quickly find these like minded people so I can start a conversation with them and talk about our shared interests.
 ### Wireframes & wireflow
 ![anitmated_gif_wireframe](https://user-images.githubusercontent.com/63976685/83650716-eef7bc80-a5b8-11ea-9c69-d42196122381.gif)
