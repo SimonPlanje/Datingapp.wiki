@@ -15,6 +15,7 @@
 ### Job story
 ![jobstory](https://user-images.githubusercontent.com/63976685/83747032-4ef56e00-a660-11ea-8280-c289244fa6b9.png)
 _https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27_
+
 When I am bored during the Corona period and am in the need of social contact with like minded people, I want to be able to quickly find these like minded people so I can start a conversation with them and talk about our shared interests.
 ### Wireframes & wireflow
 ![anitmated_gif_wireframe](https://user-images.githubusercontent.com/63976685/83650716-eef7bc80-a5b8-11ea-9c69-d42196122381.gif)
@@ -25,6 +26,13 @@ When I am bored during the Corona period and am in the need of social contact wi
 ### npm pacakges
 ### []
 ### Template engine .ejs
+
+### Code editor
+## Visual studio code
+I have always been using brackets as a code editor, but i recently started using Visual Studio Code, since it works really well with a database. It has an build in terminal and it has a lot of downloadable plugins to make the workflow more pleasant. For example, I downloaded the plugin [prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode) to make the coding experience a lot more flawless. Prettier will fix most of the the little mistakes I make while coding. For example, when i forget to close my javascipt line normally the code editor would give an error but prettier will fix the little issue automatically when I save the document.
+![prettier_instalation](https://user-images.githubusercontent.com/63976685/83748765-fb385400-a662-11ea-9ca5-6b27795a2585.PNG)
+
+Also visual studio code has a terminal integrated in the software, so you don't have to put an external terminal besides the code editor, this also makes the workflow more smooth.
 
 ## Week 4
 ### Linting: ESL lint & prettier
