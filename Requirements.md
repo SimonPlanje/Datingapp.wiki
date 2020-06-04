@@ -23,10 +23,10 @@
 * See if any other users liked you back
 * delete users from your liked list if you reconsider your impulsive decisions made in the past
 * Use a session to link the data to the current logged in account
-* edit your search/result preferences
 
 #### Could have
 * click on the chat icon if the user would like to chat with the other user
+* edit your search/result preferences
 
 #### Won't have
 * Full functional online website 
