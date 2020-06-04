@@ -18,6 +18,6 @@
 * [Templating engine](Templating)
 * [Code editor](Editor)
 
-Week 4
+## Week 4
 * [Linting](Linting)
 
