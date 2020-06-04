@@ -4,8 +4,9 @@
 "JavaScript templating refers to the client side data binding method implemented with the JavaScript language. This approach became popular thanks to JavaScript's increased use, its increase in client processing capabilities, and the trend to outsource computations to the client's web browser."
 _[Kind regards Wikipedia](https://en.wikipedia.org/wiki/JavaScript_templating#:~:text=JavaScript%20templating%20refers%20to%20the,to%20the%20client's%20web%20browser.)_
 
-
-![ejs](https://user-images.githubusercontent.com/63976685/83806554-fe0e6580-a6b1-11ea-9f06-d6dbdc46086e.PNG) ![handlebars](https://user-images.githubusercontent.com/63976685/83806556-fea6fc00-a6b1-11ea-9cbb-9a404c6322b4.PNG)
+| ejs | handlebars|
+| ----------- | ----------- |
+| ![ejs](https://user-images.githubusercontent.com/63976685/83806554-fe0e6580-a6b1-11ea-9f06-d6dbdc46086e.PNG) | ![handlebars](https://user-images.githubusercontent.com/63976685/83806556-fea6fc00-a6b1-11ea-9cbb-9a404c6322b4.PNG) |
 
 ### EJS vs Handelbars
 
