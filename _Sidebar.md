@@ -3,7 +3,7 @@
 # Backend
 # Frontend
 ## Week 1
-* [progressive enhancement(Enhancement)
+* [progressive enhancement](Enhancement)
 * [Get elements by tag name](Exercise)
 # Project tech
 ## Week 1
