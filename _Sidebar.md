@@ -5,6 +5,14 @@
 ### Week 1
 * [progressive enhancement](Enhancement)
 * [Get elements by tag name](Exercise)
+
+### Week 2
+* 
+
+### Week 3
+* [Looping](Looping)
+* [Higher Order Functions](HOF)
+
 # Project tech
 ### Week 1
 * [First ideas](Ideas)
