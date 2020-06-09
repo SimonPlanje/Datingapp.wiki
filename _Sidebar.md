@@ -4,7 +4,7 @@
 # Frontend
 ## Week 1
 * [progressive enhancement(Enhancement)
-* [Get elements by tag name](Exercise 1)
+* [Get elements by tag name](Exercise)
 # Project tech
 ## Week 1
 * [First ideas](Ideas)
