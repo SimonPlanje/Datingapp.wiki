@@ -2,6 +2,9 @@
 
 # Backend
 # Frontend
+## Week 1
+* [progressive enhancement(Enhancement)
+* [Get elements by tag name](Exercise 1)
 # Project tech
 ## Week 1
 * [First ideas](Ideas)
