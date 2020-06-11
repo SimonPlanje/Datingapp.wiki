@@ -1,4 +1,4 @@
-![logo_1](https://user-images.githubusercontent.com/63976685/84369490-31cc1c80-abd7-11ea-81c8-42b2921b06ec.png)
+![logo_2](https://user-images.githubusercontent.com/63976685/84369667-7ce62f80-abd7-11ea-8075-ac441c9d359d.png)
 # Home
 
 # Backend
