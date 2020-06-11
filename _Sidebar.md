@@ -1,17 +1,21 @@
+![logo_1](https://user-images.githubusercontent.com/63976685/84369490-31cc1c80-abd7-11ea-81c8-42b2921b06ec.png)
 # Home
 
 # Backend
 # Frontend
-### Week 1
+### Documentations
 * [progressive enhancement](Enhancement)
-* [Get elements by tag name](Exercise)
-
-### Week 2
-* 
-
-### Week 3
-* [Looping](Looping)
+* [Scope](Scope)
+* [Closures](Closures)
+* [Hoisting](Hoisting)
 * [Higher Order Functions](HOF)
+* [Looping](Looping)
+* [Prototype](Prototype)
+* [Async prgramming](Async)
+
+
+### Exercises
+* [Get elements by tag name](Exercise)
 
 # Project tech
 ### Week 1
