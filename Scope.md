@@ -51,8 +51,8 @@ When you declare a variable within curly brackets, you can access this variable 
 `console.log(hello) // Error, hello is not defined`  
 
 #### Sources
-https://css-tricks.com/javascript-scope-closures/  
-https://www.w3schools.com/js/js_scope.asp  
-https://developer.mozilla.org/en-US/docs/Glossary/Scope  
-https://www.youtube.com/watch?v=SBwoFkRjZvE
+_https://css-tricks.com/javascript-scope-closures/_  
+_https://www.w3schools.com/js/js_scope.asp_  
+_https://developer.mozilla.org/en-US/docs/Glossary/Scope_  
+_https://www.youtube.com/watch?v=SBwoFkRjZvE_  
 
