@@ -13,7 +13,7 @@ _Don't do this!_
 `let thing = 'something'`  
 `let thing = 'something else' // Error, thing has already been declared`  
 
-DON'T DECLARE YOUR VARIABLE WITH VAR!  
+**DON'T DECLARE YOUR VARIABLE WITH VAR!**  
 When a variable is declared with `var` you will overwrite the value of this variable when you declare the variable with the same name again. This makes your code hard to debug. So always use local variables, not global variables.
 
 _// Don't do this!_  
@@ -25,6 +25,27 @@ _// Don't do this!_
 
 Variables that only can be used locally in a specific part of your code are called local variables. They are like the child variables that don't share their cookies with their parents.  
 
-In Javascript there are two kinds of local scope:  
+In JavaScript there are two kinds of local scope:  
 * **Function scope**
 * **Block scope**
+
+### Function scope
+When a variable is declared inside a function it is not possible to access this variable outside this function. The variable can only be used inside the function it is declared in.  
+
+`function sayHello () {`  
+  `const hello = 'Hello CSS-Tricks Reader!'`  
+  `console.log(hello)`  
+`}`  
+
+`sayHello() // 'Hello CSS-Tricks Reader!'`  
+`console.log(hello) // Error, hello is not defined`  
+
+### Block scope
+
+When you declare a variable within curly brackets, you can access this variable within these curly brackets.  
+`{`
+  `const hello = 'Hello CSS-Tricks Reader!'`
+  `console.log(hello) // 'Hello CSS-Tricks Reader!'`
+`}`
+
+`console.log(hello) // Error, hello is not defined`
