@@ -43,9 +43,9 @@ When a variable is declared inside a function it is not possible to access this 
 ### Block scope
 
 When you declare a variable within curly brackets, you can access this variable within these curly brackets.  
-`{`
-  `const hello = 'Hello CSS-Tricks Reader!'`
-  `console.log(hello) // 'Hello CSS-Tricks Reader!'`
-`}`
-
-`console.log(hello) // Error, hello is not defined`
+`{`  
+  `const hello = 'Hello CSS-Tricks Reader!'`  
+  `console.log(hello) // 'Hello CSS-Tricks Reader!'`  
+`}`  
+  
+`console.log(hello) // Error, hello is not defined`  
