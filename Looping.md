@@ -16,6 +16,12 @@
 `} while (i < 5);`
 
 ### While statement
+`let n = 0;` \
+`let x = 0;` \
+`while (n < 3) {` \
+  `n++;` \
+  `x += n;` \
+`}` 
 
 #### Sources
 * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration \
