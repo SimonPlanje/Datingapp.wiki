@@ -29,6 +29,9 @@ Do not "over code", only using HTML and CSS has a lot lower percentage of any er
 There are a lot of ways to pursue progressive enhancement, in the following part I will explain how I applied progressive enhancement to my case.
 
 ### Code plan
+![HTML_Codeplan](https://user-images.githubusercontent.com/63976685/85210768-09fd5700-b343-11ea-9175-61ba5f3419e1.png)  \
+![CSS_Codeplan](https://user-images.githubusercontent.com/63976685/85210766-07026680-b343-11ea-8c06-670a70f7c81e.png)
+
 
 
 ### Links
