@@ -51,8 +51,12 @@ When you declare a variable within curly brackets, you can access this variable 
 `console.log(hello) // Error, hello is not defined`  
 
 #### Sources
-_https://css-tricks.com/javascript-scope-closures/_  
-_https://www.w3schools.com/js/js_scope.asp_  
-_https://developer.mozilla.org/en-US/docs/Glossary/Scope_  
-_https://www.youtube.com/watch?v=SBwoFkRjZvE_  
+
+* LearnCode.academy. (2014, 24 juli). Javascript Scope Tutorial - What Makes Javascript Weird...and Awesome Pt 4 [Video]. YouTube. https://www.youtube.com/watch?v=SBwoFkRjZvE
+
+* Liew, Z. (2019, 16 januari). JavaScript Scope and Closures. CSS-Tricks. https://css-tricks.com/javascript-scope-closures/
+
+* MDN contributors. (2020, 12 februari). Scope. MDN Web Docs. https://developer.mozilla.org/en-US/docs/Glossary/Scope
+
+* W3Schools. (z.d.). JavaScript Scope. Geraadpleegd 25 mei 2020, van https://www.w3schools.com/js/js_scope.asp
 
