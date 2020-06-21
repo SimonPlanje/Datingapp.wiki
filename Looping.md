@@ -24,4 +24,4 @@
 `}` 
 
 #### Sources
-* https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration \
+* MDN contributors. (2020, 30 januari). Loops and iteration. MDN Web Docs. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration
