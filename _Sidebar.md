@@ -6,6 +6,7 @@
 ### Documentations
 * [progressive enhancement](Enhancement)
 * [Scope](Scope)
+* [Context](Context)
 * [Closures](Closures)
 * [Hoisting](Hoisting)
 * [Higher Order Functions](HOF)
