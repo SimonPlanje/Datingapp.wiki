@@ -35,6 +35,8 @@ There are a lot of ways to pursue progressive enhancement, in the following part
 
 
 ### Links
-* https://www.shopify.com/partners/blog/what-is-progressive-enhancement-and-why-should-you-care
-* https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
-* https://www.youtube.com/watch?v=SiYFh7wutTI&t=1550s
+* Dwyer, S. (2009, 22 april). Progressive Enhancement: What It Is, And How To Use It? Smashing Magazine. https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
+
+* Tse, T. (2017, 15 februari). What is Progressive Enhancement and Why Should You Care? Shopify. https://www.shopify.com/partners/blog/what-is-progressive-enhancement-and-why-should-you-care
+
+* You Gotta Love Frontend. (2019, 4 juni). FOUC, and the Death of Progressive Enhancement [Video]. YouTube. https://www.youtube.com/watch?v=SiYFh7wutTI&t=1550s
