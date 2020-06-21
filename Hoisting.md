@@ -51,5 +51,6 @@ When you link an unnamed function to a variable the function does not get hoiste
 
 
 **Sources**
-https://www.youtube.com/watch?v=ngX9CYMaFDk
-https://www.youtube.com/watch?v=ppMlvGMT2qE&t=182s
+* Steve Griffith. (2016, 7 februari). JavaScript Hoisting [Video]. YouTube. https://www.youtube.com/watch?v=ngX9CYMaFDk
+
+* mmtuts. (2018, 4 juni). Hoisting in JavaScript Explained [Video]. YouTube. https://www.youtube.com/watch?v=ppMlvGMT2qE&t=182s
