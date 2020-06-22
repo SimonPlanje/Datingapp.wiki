@@ -4,7 +4,7 @@
 # Backend
 # Frontend
 ### Documentations
-* [progressive enhancement](Enhancement)
+* [Progressive enhancement](Enhancement)
 * [Scope](Scope)
 * [Context](Context)
 * [Closures](Closures)
