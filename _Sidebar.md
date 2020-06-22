@@ -12,10 +12,6 @@
 * [Higher Order Functions](HOF)
 * [Looping](Looping)
 
-
-### Exercises
-* [Get elements by tag name](Exercise)
-
 # Project tech
 ### Week 1
 * [First ideas](Ideas)
