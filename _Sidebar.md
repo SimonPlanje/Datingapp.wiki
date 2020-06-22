@@ -11,8 +11,6 @@
 * [Hoisting](Hoisting)
 * [Higher Order Functions](HOF)
 * [Looping](Looping)
-* [Prototype](Prototype)
-* [Async prgramming](Async)
 
 
 ### Exercises
