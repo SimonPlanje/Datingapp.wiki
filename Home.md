@@ -1,4 +1,4 @@
-Welcome to the DatingApp wiki!
+Welcome to my DatingApp feature Wiki!
 
-Mogguh Janno! 👍 
-Zie de sidebar om door mijn PT werk te navigeren.💯 
+Checkout the sidebar to checkout more about my thought process and research behind the feature.
+Enjoy!
